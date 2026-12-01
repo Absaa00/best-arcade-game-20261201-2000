@@ -1,0 +1,24 @@
+/* VOIDLIGHT HARVEST — page chrome only. All in-game art is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #05060f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #9fd8ff;
+}
+#stage { text-align: center; padding: 12px; }
+#game {
+  display: block;
+  width: min(96vw, 1280px);
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background: #05060f;
+  border: 1px solid #1d3a5f;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(38, 132, 255, 0.25), 0 0 120px rgba(120, 60, 255, 0.12);
+  cursor: crosshair;
+}
+#hint { margin: 10px 0 0; font-size: 13px; letter-spacing: 0.04em; opacity: 0.75; }
